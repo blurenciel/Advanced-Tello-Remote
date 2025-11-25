@@ -1,0 +1,9 @@
+<resources>
+    <color name="md_teal">#00897B</color>
+    <color name="md_teal_dark">#00695C</color>
+    <color name="md_teal_light">#4DB6AC</color>
+    <color name="md_on_teal">#FFFFFF</color>
+    <color name="md_background">#FFFFFF</color>
+    <color name="mode_normal_green">#4CAF50</color>
+    <color name="mode_fpv_red">#F44336</color>
+</resources>

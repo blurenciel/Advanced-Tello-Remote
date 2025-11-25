@@ -1,0 +1,22 @@
+<resources>
+
+    <style name="Theme.AdvancedTelloRemote" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/md_teal</item>
+        <item name="colorPrimaryVariant">@color/md_teal_dark</item>
+        <item name="colorSecondary">@color/md_teal_light</item>
+        <item name="android:colorBackground">@color/md_background</item>
+
+        <!-- Default style for MaterialButtons -->
+        <item name="materialButtonStyle">@style/Widget.AdvancedTelloRemote.TealButton</item>
+    </style>
+
+    <style name="Widget.AdvancedTelloRemote.TealButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/md_on_teal</item>
+        <item name="backgroundTint">@color/md_teal</item>
+        <item name="rippleColor">@color/md_teal_light</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="android:insetLeft">16dp</item>
+        <item name="android:insetRight">16dp</item>
+    </style>
+
+</resources>
